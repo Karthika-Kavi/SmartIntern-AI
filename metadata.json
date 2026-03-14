@@ -1,0 +1,8 @@
+{
+  "name": "SmartIntern AI",
+  "description": "Intelligent Internship Recommendation Platform powered by AI.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
